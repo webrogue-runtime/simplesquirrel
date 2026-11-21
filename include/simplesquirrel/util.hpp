@@ -2,6 +2,7 @@
 
 #include "object.hpp"
 
+#include <exception>
 #include <functional>
 
 namespace ssq {

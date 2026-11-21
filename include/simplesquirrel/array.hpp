@@ -3,6 +3,7 @@
 #include "object.hpp"
 #include "args.hpp"
 #include <squirrel.h>
+#include <exception>
 #include <vector>
 
 namespace ssq {
